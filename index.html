@@ -481,7 +481,12 @@ const IMAGES = {"brewers-crew": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQAB
 
 // ===== Data =====
 const PEOPLE = [
-  { id: "ryan", name: "Ryan", their: "his", amazon: "https://www.amazon.com/hz/wishlist/ls/2NJLR6PH65H8Q", updated: "", items: [
+  { id: "ryan", name: "Ryan", their: "his", amazon: "https://www.amazon.com/hz/wishlist/ls/2NJLR6PH65H8Q", updated: "Nov 26, 2026", items: [
+      { section: "Tools & gear", amazon: true, brand: "CIVIVI", name: "Elementum Folding Pocket Knife", img: "img/pocket-knife.jpg", price: 50.15, details: [["Blade", "2.96 inch, D2 steel"], ["Color", "Green"]] },
+      { section: "Tools & gear", amazon: true, brand: "YETI", name: "Rambler 24 oz Stackable Mug (ceramic lined)", img: "img/yeti-camo-mug.jpg", price: 45, details: [["Size", "24 oz"], ["Color", "Wetlands Camo"]] },
+      { section: "Tools & gear", amazon: true, brand: "CIVIVI", name: "Elementum Folding Utility Knife (box cutter)", img: "img/utility-knife.jpg", price: 37.5, details: [["Color", "Gray"]] },
+      { section: "Tools & gear", amazon: true, brand: "Klein Tools", name: "ProFlex Micro-Ratchet Impact Driver Bit Set", img: "img/klein-bits.jpg", price: 24.99, details: [["Model", "32787S"]] },
+      { section: "Tools & gear", amazon: true, brand: "SYNCWIRE", name: "MagSafe Magnetic Car Phone Mount", img: "img/car-mount.jpg", price: 20.39, details: [["Color", "Space gray"]] },
       { section: "Gift cards", brand: "Lowe's", name: "Lowe's Gift Card", img: "",
         store: "Lowe's", url: "https://www.lowes.com/l/shop/gift-cards",
         details: [["What it is", "Gift card for projects around the house"], ["Amount", "Any amount"], ["Buy at", "Lowe's website or any Lowe's store"]],
@@ -562,8 +567,46 @@ const PEOPLE = [
         price: 19.99, details: [["Color", "Beige with brown"]] }
     ] },
 
-  { id: "cameron", name: "Cameron", their: "his", amazon: "https://www.amazon.com/hz/wishlist/ls/Z9LGKE6MDT2R", updated: "", items: [] },
-  { id: "grace-june", name: "Grace & June", their: "their", amazon: "https://www.amazon.com/hz/wishlist/ls/2Z9DM1ZU5ZK8N", updated: "", items: [] }
+  { id: "cameron", name: "Cameron", their: "his", amazon: "https://www.amazon.com/hz/wishlist/ls/Z9LGKE6MDT2R", updated: "Nov 26, 2026", items: [
+      { section: "Clothes", amazon: true, brand: "Carhartt", name: "Toddler Boys' Half-Zip Logo Sweatshirt", img: "img/carhartt.jpg", price: 24.74, details: [["Size", "3T"], ["Color", "Laurel Wreath (green)"]] },
+      { section: "Clothes", amazon: true, brand: "Columbia", name: "Steens Mt II Fleece Jacket", img: "img/columbia-fleece.jpg", price: 24, details: [["Size", "3T"], ["Color", "Bright Indigo (blue)"]] },
+      { section: "Clothes", amazon: true, brand: "Aocku", name: "Boys' Jogger Sweatpants, 4-Pack", img: "img/sweatpants.jpg", price: 34.99, details: [["Size", "3T"], ["Colors", "Black, maroon, dark gray, navy"]] },
+      { section: "Clothes", amazon: true, brand: "BeiVSlley", name: "Toddler Boys' Truck Sweatshirts, 3-Pack", img: "img/truck-sweatshirts.jpg", price: 34.19, details: [["Size", "3-4T"], ["Style", "A Excavator"]] },
+      { section: "Clothes", amazon: true, brand: "Simple Joys by Carter's", name: "Boys' Full Zip Hoodies, 2-Pack", img: "img/boys-hoodies.jpg", price: 24, details: [["Size", "3T"], ["Colors", "Grey and navy"]] },
+      { section: "Clothes", amazon: true, brand: "Cooraby", name: "Toddler Boys' Crewneck Sweatshirts, 3-Pack", img: "img/crewnecks.jpg", price: 21.99, details: [["Size", "3T"], ["Colors", "Navy, red, light gray"]] },
+      { section: "Clothes", amazon: true, brand: "JeathFea", name: "Toddler Clogs (cartoon truck design)", img: "img/clogs.jpg", price: 24.99, details: [["Size", "9 Toddler"], ["Color", "Black"]] },
+      { section: "Clothes", amazon: true, brand: "Sladatona", name: "Boys' Cotton Briefs (dino, shark, truck)", img: "img/briefs.jpg", price: 15.99, details: [["Size", "3"], ["Colors", "Yellow, blue, black, green"]] },
+      { section: "Clothes", amazon: true, brand: "GRPSKCOS", name: "Non-Slip Toddler Socks, 12 Pairs", img: "img/socks.jpg", price: 12.47, details: [["Size", "3-5T"], ["Color", "Black"]] },
+      { section: "Toys & activities", amazon: true, brand: "iPlay, iLearn", name: "Bouncy Pals Dinosaur Hopper", img: "img/hopper.jpg", price: 29.99, details: [["Style", "Dinosaur Hopper"]] },
+      { section: "Toys & activities", amazon: true, brand: "HOOMOON", name: "Kids Camera", img: "img/camera.jpg", price: 24.69, details: [["Color", "Green"]] },
+      { section: "Toys & activities", amazon: true, brand: "Uregoio", name: "Dinosaur Egg Dig Kit (24 dinosaurs)", img: "img/dino-dig.jpg", price: 19.37, details: [["Size", "Small"]] },
+      { section: "Toys & activities", amazon: true, brand: "Walenty", name: "Alphabet Dinosaur Toys, 26 Pieces", img: "img/alphabet-dinos.jpg", price: 18.55, details: [] },
+      { section: "Toys & activities", amazon: true, brand: "Niovexium", name: "LED Dinosaur Headlamp for Kids", img: "img/headlamp.jpg", price: 15.99, details: [["Color", "Green"]] },
+      { section: "Toys & activities", amazon: true, brand: "COVLUROTO", name: "Montessori Kitchen Toys, 15 Pieces", img: "img/kitchen-toys.jpg", price: 9.4, details: [] },
+      { section: "Toys & activities", amazon: true, brand: "SOCOLER", name: "Paint with Water Coloring Books", img: "img/paint-traffic.jpg", price: 7.99, details: [["Theme", "Traffic"]] },
+      { section: "Toys & activities", amazon: true, brand: "ALNETI", name: "Paint with Water Coloring Books", img: "img/paint-dinos.jpg", price: 7.88, details: [["Theme", "Dinosaurs"]] }
+    ] },
+  { id: "grace-june", name: "Grace & June", their: "their", amazon: "https://www.amazon.com/hz/wishlist/ls/2Z9DM1ZU5ZK8N", updated: "Nov 26, 2026", items: [
+      { section: "Toys & play", amazon: true, brand: "Smart Steps", name: "Bounce N' Play 3-in-1 Activity Center", img: "img/activity-center.jpg", price: 63.99, details: [["Color", "Harmony Pink"]] },
+      { section: "Toys & play", amazon: true, brand: "Smart Steps", name: "Trend Activity Walker", img: "img/walker.jpg", price: 38.39, details: [["Color", "Emily (pink)"]] },
+      { section: "Toys & play", amazon: true, brand: "VTech", name: "Busy Learners Activity Cube", img: "img/activity-cube.jpg", price: 19.97, details: [["Color", "Purple"]] },
+      { section: "Toys & play", amazon: true, brand: "VTech", name: "Lil' Critters Moosical Beads", img: "img/moosical-beads.jpg", price: 17.99, details: [["Color", "Purple"]] },
+      { section: "Toys & play", amazon: true, brand: "TOHIBEE", name: "Montessori Sensory Teething Toy", img: "img/teething-toy.jpg", price: 9.99, details: [["Color", "Light pink"]] },
+      { section: "Toys & play", amazon: true, brand: "Fu Store", name: "Hollow Teether Tubes (apple shape)", img: "img/teether-tubes.jpg", price: 7.59, details: [["Colors", "Green, blue, pink, yellow, purple"]] },
+      { section: "Baby gear", amazon: true, brand: "Graco", name: "Slim Spaces Compact Baby Swing", img: "img/swing.jpg", price: 87.99, details: [["Color", "Tate"]] },
+      { section: "Baby gear", amazon: true, brand: "Momcozy", name: "Baby Play Mat for Floor", img: "img/play-mat.jpg", price: 33.99, details: [["Size", "50 x 50 inch"], ["Color", "Leopard brown"]] },
+      { section: "Baby gear", amazon: true, brand: "lulunemo", name: "Hook-On High Chair (portable)", img: "img/hook-on-chair.jpg", price: 30.62, details: [["Color", "Grey"]] },
+      { section: "Baby gear", amazon: true, brand: "Bright Starts", name: "Pop 'N Sit Portable Booster Seat", img: "img/booster.jpg", price: 29.97, details: [["Color", "Core Pink"]] },
+      { section: "Baby gear", amazon: true, brand: "Alpine", name: "Muffy Baby Ear Muffs (noise protection)", img: "img/ear-muffs-pink.jpg", price: 26.21, details: [["Color", "Rose Pink"]] },
+      { section: "Baby gear", amazon: true, brand: "Alpine", name: "Muffy Baby Ear Muffs (noise protection)", img: "img/ear-muffs-purple.jpg", price: 26.21, details: [["Color", "Dawn Purple"]] },
+      { section: "Baby gear", amazon: true, brand: "Munchkin", name: "Snack Catcher Snack Cups, 2-Pack", img: "img/snack-cups.jpg", price: 5.99, details: [["Colors", "Pink and purple"]] },
+      { section: "Clothes & sleep", amazon: true, brand: "Magic Sleepsuit", name: "Baby Merlin's Magic Sleepsuit (cotton)", img: "img/sleepsuit.jpg", price: 49.95, details: [["Size", "Small (12-18 lbs)"], ["Color", "Pink"]] },
+      { section: "Clothes & sleep", amazon: true, brand: "Simple Joys by Carter's", name: "Girls' Full Zip Hoodies, 2-Pack", img: "img/girls-hoodies.jpg", price: 19.5, details: [["Size", "3-6 months"], ["Colors", "Light grey and pink"]] },
+      { section: "Clothes & sleep", amazon: true, brand: "Kaipiclos", name: "Baby Girl Sweatsuit Outfit", img: "img/sweatsuit.jpg", price: 18.99, details: [["Size", "0-6 months"], ["Color", "Chicken print"]] },
+      { section: "Clothes & sleep", amazon: true, brand: "Yoofoss", name: "Organic Cotton Baby Sleepers", img: "img/sleepers.jpg", price: 17.99, details: [["Size", "3-6 months"], ["Color", "Brown flower"]] },
+      { section: "Clothes & sleep", amazon: true, brand: "Simple Joys by Carter's", name: "Baby Girls' Fleece Pants, 4-Pack", img: "img/fleece-pants.jpg", price: 17.5, details: [["Size", "3-6 months"], ["Colors", "Pink, black and grey heather"]] },
+      { section: "Clothes & sleep", amazon: true, brand: "Zutano", name: "Cozie Fleece Baby Booties with Grippers", img: "img/booties.jpg", price: 16.95, details: [["Size", "3 months"], ["Color", "Cream"]] }
+    ] }
 ];
 
 
@@ -777,8 +820,10 @@ function giftCard(p, it) {
   const d = el("details", "gift" + (it.amazon ? " amazon" : " direct"));
   const s = el("summary");
   const ph = el("div", "g-photo");
-  if (it.img && IMAGES[it.img]) {
-    const im = el("img"); im.src = IMAGES[it.img]; im.alt = ""; im.width = 240; im.height = 240;
+  const src = it.img ? (IMAGES[it.img] || (it.img.startsWith("img/") ? it.img : "")) : "";
+  if (src) {
+    const im = el("img"); im.src = src; im.alt = ""; im.width = 240; im.height = 240;
+    im.addEventListener("error", () => { im.remove(); ph.classList.add("none"); ph.insertAdjacentHTML("afterbegin", GIFT_ICON); });
     ph.appendChild(im);
   } else {
     ph.classList.add("none"); ph.innerHTML = GIFT_ICON;
