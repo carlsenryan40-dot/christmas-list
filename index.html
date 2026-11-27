@@ -324,7 +324,6 @@ main.gutter { padding-block: 26px 40px; display: grid; gap: 28px; }
 .blessing p { margin: 0; font-family: var(--serif); font-style: italic; font-size: 23px; line-height: 1.45; color: var(--ink); max-width: 32ch; }
 .blessing .amen { font-family: var(--caps); font-style: normal; font-weight: 700; font-size: 16px; letter-spacing: .3em; color: var(--pine); }
 
-
 @media print {
   body { background: #fff !important; font-size: 14pt; }
   .scene, .advent-strip, .garlands, .pick-help, .toolbar, .music, .verse, .blessing, .foot, #sky { display: none !important; }
@@ -481,17 +480,23 @@ const IMAGES = {"brewers-crew": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQAB
 
 // ===== Data =====
 const PEOPLE = [
-  { id: "ryan", name: "Ryan", their: "his", amazon: "https://www.amazon.com/hz/wishlist/ls/2NJLR6PH65H8Q", updated: "Nov 26, 2026", items: [
+  { id: "ryan", name: "Ryan", their: "his", amazon: "https://www.amazon.com/hz/wishlist/ls/2NJLR6PH65H8Q", updated: "Nov 26–27, 2026", items: [
+      { section: "Gift cards", brand: "Lowe's", name: "Lowe's Gift Card", img: "",
+        store: "Lowe's", url: "https://www.lowes.com/l/shop/gift-cards",
+        details: [["What it is", "Gift card for projects around the house"], ["Amount", "Any amount"], ["Buy at", "Lowe's website or any Lowe's store"]],
+        note: "<strong>You choose the amount.</strong> A card bought in the store works just as well as one bought online.",
+        short: "Lowe's gift card (any amount)", textNote: "Any amount. Online or in store." },
       { section: "Tools & gear", amazon: true, brand: "CIVIVI", name: "Elementum Folding Pocket Knife", img: "img/pocket-knife.jpg", price: 50.15, details: [["Blade", "2.96 inch, D2 steel"], ["Color", "Green"]] },
       { section: "Tools & gear", amazon: true, brand: "YETI", name: "Rambler 24 oz Stackable Mug (ceramic lined)", img: "img/yeti-camo-mug.jpg", price: 45, details: [["Size", "24 oz"], ["Color", "Wetlands Camo"]] },
       { section: "Tools & gear", amazon: true, brand: "CIVIVI", name: "Elementum Folding Utility Knife (box cutter)", img: "img/utility-knife.jpg", price: 37.5, details: [["Color", "Gray"]] },
       { section: "Tools & gear", amazon: true, brand: "Klein Tools", name: "ProFlex Micro-Ratchet Impact Driver Bit Set", img: "img/klein-bits.jpg", price: 24.99, details: [["Model", "32787S"]] },
       { section: "Tools & gear", amazon: true, brand: "SYNCWIRE", name: "MagSafe Magnetic Car Phone Mount", img: "img/car-mount.jpg", price: 20.39, details: [["Color", "Space gray"]] },
-      { section: "Gift cards", brand: "Lowe's", name: "Lowe's Gift Card", img: "",
-        store: "Lowe's", url: "https://www.lowes.com/l/shop/gift-cards",
-        details: [["What it is", "Gift card for projects around the house"], ["Amount", "Any amount"], ["Buy at", "Lowe's website or any Lowe's store"]],
-        note: "<strong>You choose the amount.</strong> A card bought in the store works just as well as one bought online.",
-        short: "Lowe's gift card (any amount)", textNote: "Any amount. Online or in store." }
+      { section: "Outdoors", amazon: true, brand: "Coleman", name: "Xtreme Rolling Cooler with Wheels", img: "img/coleman-cooler.jpg", price: 38.99, details: [["Color", "Blue"]] },
+      { section: "Outdoors", amazon: true, brand: "Stanley", name: "Heritage Classic Vacuum Bottle, 1.1 qt", img: "img/stanley-bottle.jpg", price: 35.7, details: [["Size", "1.1 qt (35.2 oz)"], ["Color", "Hammertone Green"]] },
+      { section: "Clothes & winter wear", amazon: true, brand: "Yaktrax", name: "Adventure Grip Winter Traction Device (ice grips for boots)", img: "img/yaktrax.jpg", price: 24.06, details: [["Size", "Large"]],
+        note: "<strong>Black Friday price</strong> when added Nov 27. The regular price is $34.99." },
+      { section: "Clothes & winter wear", amazon: true, brand: "Dickies", name: "Men's Dri-Tech Quarter Socks, 6 Pairs", img: "img/dickies-socks.jpg", price: 11.19, details: [["Size", "Large"], ["Color", "Black"]],
+        note: "<strong>Sale price</strong> when added Nov 27. The usual price is about $15." },
     ] },
 
   { id: "marissa", name: "Marissa", their: "her", updated: "Oct 31, 2026",
@@ -528,6 +533,16 @@ const PEOPLE = [
       { section: "Clothes", amazon: true, brand: "Trendy Queen", name: "Cropped Zip-Up Hoodie", img: "cropped-hoodie",
         price: 26.99, details: [["Size", "XL"], ["Color", "Grey"]] },
       // Kitchen
+      { section: "Clothes", amazon: true, brand: "HEEKPEK", name: "Fleece Half-Zip Sweatshirt (army green)", img: "img/heekpek-green.jpg",
+        price: 40.99, details: [["Size", "XL"], ["Color", "Army green"]] },
+      { section: "Clothes", amazon: true, brand: "HEEKPEK", name: "Fleece Half-Zip Sweatshirt (brown)", img: "img/heekpek-brown.jpg",
+        price: 35.14, details: [["Size", "XL"], ["Color", "Brown"]] },
+      { section: "Clothes", amazon: true, brand: "ERGOfoot", name: "Orthopedic Slippers with Arch Support", img: "img/slippers.jpg",
+        price: 34.39, details: [["Size", "Women's 9"], ["Color", "Grey"]] },
+      { section: "Clothes", amazon: true, brand: "Oyamiki", name: "Plaid Button-Down Shirt", img: "img/plaid-shirt.jpg",
+        price: 26.99, details: [["Size", "XL"], ["Color", "Black and khaki plaid"]] },
+      { section: "Clothes", amazon: true, brand: "EBMORE", name: "Merino Wool Slouch Boot Socks", img: "img/slouch-socks.jpg",
+        price: 16.11, details: [["Size", "Medium"], ["Colors", "Black, khaki, grey, white"]] },
       { section: "Kitchen", amazon: true, brand: "Cuisinart", name: "Bread Maker (2 lb, programmable)", img: "bread-maker",
         price: 166.77, details: [["Model", "Compact 2 lb automatic"]] },
       { section: "Kitchen", amazon: true, brand: "Cuisinart", name: "Stainless Sauté Pan with Lid", img: "saute",
@@ -550,6 +565,12 @@ const PEOPLE = [
       { section: "Kitchen", amazon: true, brand: "Mfacoy", name: "Large Salad Bowls, 2-Pack", img: "salad-bowls",
         price: 20.99, details: [["Size", "8 inch, 60 oz"], ["Color", "White"]] },
       // Beauty, travel & more
+      { section: "Kitchen", amazon: true, brand: "YETI", name: "Rambler 10 oz Wine Tumbler (ceramic lined)", img: "img/yeti-wine.jpg",
+        price: 30, details: [["Size", "10 oz"], ["Color", "Pampa Green"]] },
+      { section: "Kitchen", amazon: true, brand: "YETI", name: "Rambler 16 oz Stackable Coffee Tumbler", img: "img/yeti-tumbler-16.jpg",
+        price: 28, details: [["Size", "16 oz"], ["Color", "Pampa Green"]] },
+      { section: "Kitchen", amazon: true, brand: "Yedio", name: "Ceramic Gravy Boat with Saucer", img: "img/gravy-boat.jpg",
+        price: 14.07, details: [["Size", "18 oz"], ["Color", "White"]] },
       { section: "Beauty, travel & more", brand: "NOYZ", name: "Loose Ends Perfume", img: "perfume",
         price: 85, store: "Ulta",
         url: "https://www.ulta.com/p/loose-ends-eau-de-parfum-pimprod2061298?sku=2662316",
@@ -557,6 +578,8 @@ const PEOPLE = [
         note: "<strong>Get the 1.69 oz bottle.</strong> The link opens to that size. Most Ulta coupons don't work on this brand.",
         short: "NOYZ Loose Ends perfume (1.69 oz bottle)",
         textNote: "Only sold at Ulta." },
+      { section: "Beauty, travel & more", amazon: true, brand: "LMNT", name: "Zero Sugar Electrolyte Drink Mix", img: "img/lmnt.jpg",
+        price: 44.47, details: [["Flavor", "Grapefruit Salt"], ["Amount", "30 packets"]] },
       { section: "Beauty, travel & more", amazon: true, brand: "Bloom Nutrition", name: "Zero Sugar Energy Drinks", img: "bloom",
         price: 32.49, details: [["Flavor", "Shirley Temple"], ["Amount", "12-pack"]] },
       { section: "Beauty, travel & more", amazon: true, brand: "BAGSMART", name: "Hanging Toiletry Bag", img: "bagsmart",
@@ -578,6 +601,7 @@ const PEOPLE = [
       { section: "Clothes", amazon: true, brand: "Sladatona", name: "Boys' Cotton Briefs (dino, shark, truck)", img: "img/briefs.jpg", price: 15.99, details: [["Size", "3"], ["Colors", "Yellow, blue, black, green"]] },
       { section: "Clothes", amazon: true, brand: "GRPSKCOS", name: "Non-Slip Toddler Socks, 12 Pairs", img: "img/socks.jpg", price: 12.47, details: [["Size", "3-5T"], ["Color", "Black"]] },
       { section: "Toys & activities", amazon: true, brand: "iPlay, iLearn", name: "Bouncy Pals Dinosaur Hopper", img: "img/hopper.jpg", price: 29.99, details: [["Style", "Dinosaur Hopper"]] },
+      { section: "Toys & activities", amazon: true, brand: "Refresh Sports", name: "Toss and Catch Ball Game (sticky paddles and balls)", img: "img/toss-catch.jpg", price: 26.47, details: [["Style", "2 Pack"]] },
       { section: "Toys & activities", amazon: true, brand: "HOOMOON", name: "Kids Camera", img: "img/camera.jpg", price: 24.69, details: [["Color", "Green"]] },
       { section: "Toys & activities", amazon: true, brand: "Uregoio", name: "Dinosaur Egg Dig Kit (24 dinosaurs)", img: "img/dino-dig.jpg", price: 19.37, details: [["Size", "Small"]] },
       { section: "Toys & activities", amazon: true, brand: "Walenty", name: "Alphabet Dinosaur Toys, 26 Pieces", img: "img/alphabet-dinos.jpg", price: 18.55, details: [] },
@@ -607,6 +631,7 @@ const PEOPLE = [
       { section: "Clothes & sleep", amazon: true, brand: "Simple Joys by Carter's", name: "Baby Girls' Fleece Pants, 4-Pack", img: "img/fleece-pants.jpg", price: 17.5, details: [["Size", "3-6 months"], ["Colors", "Pink, black and grey heather"]] },
       { section: "Clothes & sleep", amazon: true, brand: "Zutano", name: "Cozie Fleece Baby Booties with Grippers", img: "img/booties.jpg", price: 16.95, details: [["Size", "3 months"], ["Color", "Cream"]] }
     ] }
+  
 ];
 
 
@@ -745,7 +770,8 @@ const narrow = () => document.querySelector("main").clientWidth < 560;
 function renderTabs() {
   const host = document.getElementById("tabs");
   host.innerHTML = "";
-  const rows = narrow() ? [PEOPLE.slice(0, 3), PEOPLE.slice(3)] : [PEOPLE];
+  const half = Math.ceil(PEOPLE.length / 2);
+  const rows = narrow() ? [PEOPLE.slice(0, half), PEOPLE.slice(half)] : [PEOPLE];
   rows.forEach(group => {
     const row = el("div", "garland-row");
     row.dataset.n = group.length;
@@ -901,26 +927,8 @@ function renderPanel() {
 
   const amazonCount = p.items.filter(i => i.amazon).length;
   const directCount = p.items.length - amazonCount;
-  if (p.amazon && amazonCount) {
-    const box = el("div", "howto");
-    box.innerHTML = `<span class="seal" aria-hidden="true"><svg viewBox="0 0 20 24" width="18" height="22"><path d="M10 2 V22 M4 8 H16" stroke="#f7ebc4" stroke-width="3" stroke-linecap="round"/></svg></span><h3>How to buy</h3><ol></ol>`;
-    const ol = box.querySelector("ol");
-    const dot = (c1, c2) => `<svg class="ribbon-dot" viewBox="0 0 54 44" aria-hidden="true"><path d="M27 22 C 18 6, 2 6, 4 16 C 6 26, 20 26, 27 22 Z M27 22 C 36 6, 52 6, 50 16 C 48 26, 34 26, 27 22 Z" fill="${c1}"/><path d="M25 23 L16 42 L21 39 L24 43 L27 25 Z M29 23 L38 42 L33 39 L30 43 L27 25 Z" fill="${c2}"/><ellipse cx="27" cy="22" rx="5" ry="4.5" fill="${c2}"/></svg>`;
-    const li1 = el("li"); li1.innerHTML = dot("#2c6a4a", "#173f2c") + "<div></div>";
-    li1.lastChild.innerHTML = `<strong>Green bow:</strong> ${amazonCount} gifts are on ${p.their} Amazon wish list. Buy them there so nobody gets the same thing twice.`;
-    ol.appendChild(li1);
-    if (directCount) {
-      const li2 = el("li"); li2.innerHTML = dot("#c4262f", "#7f171d") + "<div></div>";
-      li2.lastChild.innerHTML = `<strong>Red bow:</strong> ${directCount === 1 ? "this gift has" : `${directCount} gifts have`} ${directCount === 1 ? "its" : "their"} own store link. Open the card and tap the red button.`;
-      ol.appendChild(li2);
-    }
-    const a = el("a", "buy");
-    a.style.setProperty("--ribbon", "#22583e"); a.style.setProperty("--ribbon-2", "#163d2b");
-    a.href = p.amazon; a.target = "_blank"; a.rel = "noopener";
-    a.innerHTML = `<span></span>${ARROW}`; a.firstChild.textContent = "Open Amazon wish list";
-    box.appendChild(a);
-    panel.appendChild(box);
-  } else if (p.amazon) {
+  // The "How to buy" box was removed Nov 27, 2026 at Ryan's request. Each gift card still says where to buy it.
+  if (p.amazon && !amazonCount) {
     const box = el("div", "howto");
     box.innerHTML = `<span class="seal" aria-hidden="true"><svg viewBox="0 0 20 24" width="18" height="22"><path d="M10 2 V22 M4 8 H16" stroke="#f7ebc4" stroke-width="3" stroke-linecap="round"/></svg></span><h3>Amazon wish list</h3><p style="margin:0;font-size:18px"></p>`;
     box.querySelector("p").textContent = `${p.name} also has an Amazon wish list with more gift ideas. Buy from the list so nobody gets the same thing twice.`;
@@ -1129,5 +1137,6 @@ const firstWithItems = (PEOPLE.find(p => p.items.length) || PEOPLE[0]).id;
 wasNarrow = narrow();
 select(PEOPLE.some(p => p.id === fromHash) ? fromHash : firstWithItems, false);
 </script>
-</body>
-</html>
+
+
+</body></html>
